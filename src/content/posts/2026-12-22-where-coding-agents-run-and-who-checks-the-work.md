@@ -24,7 +24,7 @@ Once you strip the demos away, nearly every difference comes down to four questi
 The first and third questions put everyone on a map.
 
 <figure class="shot">
-  <img class="shot-dark" src="/blog/2026-12-22-where-coding-agents-run-and-who-checks-the-work/market-map-dark.webp" alt="A two by two map. Across: runs in the vendor's cloud to runs on your infrastructure. Up: a developer at the keyboard to a whole feature unattended. Devin, Copilot coding agent, Claude Code cloud and Codex sit in hosted task agents. Grok Build and Kiro sit in hosted assistants. OpenHands and Coder Agents sit in self-hosted agents, with Specmarshal above them. Tabnine sits in self-hosted assistants, and Factory sits on the line between hosted and self-hosted." width="1400" height="866" loading="lazy">
+  <img class="shot-dark" src="/blog/2026-12-22-where-coding-agents-run-and-who-checks-the-work/market-map-dark.webp" alt="A two by two map. Across: runs in the vendor's cloud to runs on your infrastructure. Up: a developer at the keyboard to a whole feature unattended. Devin, Copilot coding agent, Claude Code cloud and Codex sit in hosted task agents. Grok Build and Kiro sit in hosted assistants. OpenHands and Coder Agents sit in self-hosted agents, with Specmarshal above them. Tabnine, now owned by Tricentis, sits in self-hosted assistants, and Factory sits on the line between hosted and self-hosted." width="1400" height="866" loading="lazy">
   <img class="shot-light" src="/blog/2026-12-22-where-coding-agents-run-and-who-checks-the-work/market-map-light.webp" alt="" width="1400" height="866" loading="lazy">
   <figcaption>Placed from each product's own description, not measured.</figcaption>
 </figure>
@@ -49,7 +49,7 @@ If your security team said no to everything above, this is where you end up.
 
 - [OpenHands](https://openhands.dev/pricing) is open source under MIT, with a commercial self-hosted edition that adds RBAC, SSO and budgets. You bring your own model key.
 - [Coder Agents](https://coder.com/blog/introducing-coder-agents), in beta since May, runs agents in isolated workspaces on infrastructure you control, against Anthropic, OpenAI, Google, Bedrock or your own OpenAI-compatible server.
-- [Tabnine](https://tabnine.com/pricing) runs as SaaS, in your VPC, on-prem or fully air-gapped, with your own model or theirs.
+- Tabnine used to sit here, running on-prem or fully air-gapped, but [Tricentis bought it in July](https://www.tricentis.com/news/tricentis-acquires-tabnine) to feed its testing agents, and tabnine.com now sends you to Tricentis. Whether it stays a coding tool you can buy on its own is unclear, which is the same lesson as Cursor: check who owns your tool before you build on it.
 - [Factory](https://docs.factory.com/enterprise.md) sits on the line. Most of its plans run in Factory's cloud, but the enterprise plan can run on your own machines, CI runners or Kubernetes.
 
 These give you somewhere safe to run an agent, which is a real thing to have, and it's the first thing a regulated company asks about. They leave the fourth question mostly where they found it, though. You get one task, one session, and a person reading the diff afterwards.
@@ -89,14 +89,14 @@ What each vendor says about itself, read on December 22, 2026:
 - [The New Stack: SpaceX folds Cursor into Grok Build](https://thenewstack.io/spacex-cursor-grok-build/)
 - [OpenHands: plans](https://openhands.dev/pricing) and [Enterprise vs open source](https://docs.openhands.dev/enterprise/enterprise-vs-oss)
 - [Coder: Introducing Coder Agents](https://coder.com/blog/introducing-coder-agents)
-- [Tabnine: Agentic Platform](https://tabnine.com/pricing)
+- [Tricentis: Tricentis acquires Tabnine](https://www.tricentis.com/news/tricentis-acquires-tabnine)
 - [Factory: Enterprise](https://docs.factory.com/enterprise.md)
 
 ## TLDR
 
 - Hosted task agents (Devin, Copilot, Claude Code, Codex) take one issue to one pull request in the vendor's cloud, and the checking is yours.
 - Assistants (Grok Build, Kiro) help a developer who's watching. Kiro plans from a spec, which is the right idea.
-- Self-hosted agents (OpenHands, Coder, Tabnine, Factory's enterprise plan) give you a safe place to run one, and the checking is still yours.
+- Self-hosted agents (OpenHands, Coder, Factory's enterprise plan) give you a safe place to run one, and the checking is still yours.
 - Specmarshal takes a whole spec through planning, building, your own tests, a separate review and the docs, on your cluster, with your model.
 - Ask every vendor who checks the work, and whether it's the agent.
 
