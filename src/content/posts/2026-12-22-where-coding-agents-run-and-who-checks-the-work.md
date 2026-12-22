@@ -77,6 +77,21 @@ Whoever you end up talking to, these are the questions that matter more than the
 5. What stops it, and what happens to the work in progress when it does?
 6. Can I see what it did without reading every log line?
 
+## Sources
+
+What each vendor says about itself, read on December 22, 2026:
+
+- [Cognition: Devin plans and enterprise budgets](https://www.usagepricing.com/blueprint/activity/cognition-2026-10-30-enterprise-acu-budgets)
+- [GitHub: Copilot billing for organizations and enterprises](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-organizations-and-enterprises)
+- [Anthropic: Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+- [OpenAI: Codex for teams](https://openai.com/index/codex-flexible-pricing-for-teams/)
+- [Kiro: specs, vibes and usage](https://kiro.dev/blog/understanding-kiro-pricing-specs-vibes-usage-tracking/)
+- [The New Stack: SpaceX folds Cursor into Grok Build](https://thenewstack.io/spacex-cursor-grok-build/)
+- [OpenHands: plans](https://openhands.dev/pricing) and [Enterprise vs open source](https://docs.openhands.dev/enterprise/enterprise-vs-oss)
+- [Coder: Introducing Coder Agents](https://coder.com/blog/introducing-coder-agents)
+- [Tabnine: Agentic Platform](https://tabnine.com/pricing)
+- [Factory: Enterprise](https://docs.factory.com/enterprise.md)
+
 ## TLDR
 
 - Hosted task agents (Devin, Copilot, Claude Code, Codex) take one issue to one pull request in the vendor's cloud, and the checking is yours.
