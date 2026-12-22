@@ -66,16 +66,6 @@ That's my answer to the fourth question: the agent writes the code, and everythi
 
 Last week, on our own repositories, it delivered 99 specs, 335 tickets and 101 pull requests. That's our code, measured by us, so read it as what's possible and not as what you'll get.
 
-## Where it falls short
-
-I'd rather you hear this from me than find it in a pilot.
-
-- Your code has to be on GitHub. Tickets can come from GitHub Issues or Azure Boards, but there's no Jira or GitLab.
-- It doesn't help a developer in the editor. Your team keeps whatever they type in today.
-- It works from specs, and a sloppy spec gets you a sloppy result. The planning session helps, but somebody still has to know what they want built.
-- It doesn't always finish on its own yet. The share of our specs that finished with no hand help went from about a quarter in the first week of December to 59% by the middle of the month. That's climbing fast, but it means a first week will still have parked specs waiting on a person.
-- It's in private alpha, with one company evaluating it.
-
 ## What I'd ask any vendor
 
 Whoever you end up talking to, these are the questions that matter more than the demo:
