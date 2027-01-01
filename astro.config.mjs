@@ -1,16 +1,16 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
-import robotsTxt from 'astro-robots-txt';
 
 // https://astro.build/config
 export default defineConfig({
   site: 'https://integratn.io',
+  // Astro 7 defaults to 'jsx', which drops the space before an inline element that opens a source line.
+  compressHTML: true,
   integrations: [
     mdx(),
     // Tag and category listings are noindex (thin, overlapping pages), so the sitemap leaves them out.
     sitemap({ filter: (page) => !/\/blog\/(tags|categories)\//.test(page) }),
-    robotsTxt(),
   ],
   // Code blocks carry both GitHub themes as variables; site.css picks one by display mode.
   markdown: {
