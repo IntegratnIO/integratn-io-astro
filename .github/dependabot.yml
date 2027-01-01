@@ -20,15 +20,22 @@ updates:
       actions:
         patterns: ["*"]
 
-  # No catch-all group: a group opens once any one member is past its cooldown
-  # and takes the rest along however new they are, which would undo the hold.
+  # Two pull requests a week at most: minor and patch updates together, majors
+  # together. A group opens once its first member clears the cooldown and takes
+  # the rest along, so a member can be newer than 14 days.
   - package-ecosystem: npm
     directory: /
     schedule:
       interval: weekly
-    open-pull-requests-limit: 5
     cooldown:
       default-days: 14
     commit-message:
       prefix: build
       include: scope
+    groups:
+      minor-and-patch:
+        patterns: ["*"]
+        update-types: [minor, patch]
+      major:
+        patterns: ["*"]
+        update-types: [major]
