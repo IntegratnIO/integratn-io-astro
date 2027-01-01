@@ -1,0 +1,34 @@
+# What moves the pins in this repository.
+#
+# A security update opens as soon as an advisory names a version in use,
+# whatever the cooldown says. A version update waits 14 days after the release,
+# the window in which a hijacked release (a stolen publish token, a worm
+# republishing patch versions) is usually found and pulled.
+version: 2
+updates:
+  # One pull request moves every workflow action.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 14
+    commit-message:
+      prefix: ci
+      include: scope
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # No catch-all group: a group opens once any one member is past its cooldown
+  # and takes the rest along however new they are, which would undo the hold.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 14
+    commit-message:
+      prefix: build
+      include: scope
